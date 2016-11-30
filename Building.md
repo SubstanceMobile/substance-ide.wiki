@@ -10,4 +10,10 @@ To change the way the IDE handles builds, open settings. Then go to "Packages", 
    * Avian - Compile a Gradle project, but then package it with Avian. **WIP**
    * Fusion - Compile a special Fusion project, which doesn't have a standard yet. This will eventually become the default though. **WIP**
    * Android - Compile Android projects **WIP**
-* 
+   * Custom - Use custom configuration options
+* Run task
+* Debug task
+* Release task
+* Build file
+ * Specifies the filename of the build instructions.
+ * Default: `build.gradle`
