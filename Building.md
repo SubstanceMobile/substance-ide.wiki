@@ -17,8 +17,8 @@ To change the way the IDE handles builds, open settings. Then go to "Packages", 
 * Debug task
  * Specifies what task `build:debug` should run.
  * Default
-  * For Android preset: `assembleDebug`
-  * For everything else: **WIP**
+   * For Android preset: `assembleDebug`
+   * For everything else: **WIP**
 * Release task
  * Specifies what task `build:release` runs
  * Default: `jar`
