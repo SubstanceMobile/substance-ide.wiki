@@ -4,9 +4,9 @@ The Substance IDE uses [Gradle](gradle.org) as its build system.
 To build a Gradle project, just run `build:run` from your Command Palette.
 
 ## Supported Tasks
-`build:run`: Runs the project. Compiles the code and runs it. On Android, this also uses ADB to install and run the APK.
-`build:debug`: **WIP**
-`build: release`: Builds a package that can be distributed. A Jar by default.
+* `build:run`: Runs the project. Compiles the code and runs it. On Android, this also uses ADB to install and run the APK.
+* `build:debug`: **WIP**
+* `build: release`: Builds a package that can be distributed. A Jar by default.
 
 ## Customising Builds
 To change the way the IDE handles builds, open settings. Then go to "Packages", then find "build fusion". Select it. This brings up the settings for the compiler. Go to advanced. Here you have a few options.
